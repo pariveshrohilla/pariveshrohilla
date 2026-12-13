@@ -4,23 +4,20 @@
 
 
 
-<h3 align="center">Creative And Fast Learner </h3>
+<h3 align="center">Joined the world of AI, one model at a time</h3>
 <br/>
 
 <div align="center">
 
-🔭 I’m currently working On Self to improve some more languages like Go , FLutter , Machine learning......
+💼 I’m excited to share that I've officially stepped into the corporate world as a **Machine Learning Engineer Intern at Caleedo!**
 <br>
-
-🌱 I’m currently learning **Machine Learning,Java , DSA..........**
-
 📫 How to reach me **pari040105@gmail.com**
 <br>
 <br>
 
 </div>
 
-<h2 alignn = "center" > Social </h2>
+<h2 align = "center" > Social </h2>
 
 <div align="center"> 
   
@@ -68,23 +65,11 @@
 
 <br/><br/>
 
-## Activity Graph:
-<div align="center" >
-  <img  width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pariveshrohilla&bg_color=09131B&color=ff652f&line=FFE400&point=ff652f&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-</div>
 
 
-
-
-
-<h4 align="center">
-  <a href="https://github.com/pariveshrohilla?tab=repositories" title="Show Repositories">🔎Wanna check out more Repo ,  Show More 🔍</a>
-</h4>
-
-
-
-
-## Visitor count
+<h2 align="center"> Visitor count
+  <hr>
+  
 <a href="https://github.com/pariveshrohilla/github-profile-views-counter">
     <img src="https://komarev.com/ghpvc/?username=pariveshrohilla&style=for-the-badge&color=blue">
 </a>
