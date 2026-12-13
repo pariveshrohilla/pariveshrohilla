@@ -10,9 +10,7 @@
 <div align="center">
 
 💼 I’m excited to share that I've officially stepped into the corporate world as a **Machine Learning Engineer Intern at Caleedo!**
-<br>
-📫 How to reach me **pari040105@gmail.com**
-<br>
+
 <br>
 
 </div>
@@ -36,10 +34,6 @@
 </a>
 <Br>
 </div>
-<div align="center">
-   <img src="https://readme-jokes.vercel.app/api" alt="Jokes Card" />
-
-</div>
 
 <hr/>
 
@@ -61,6 +55,8 @@
 <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=pariveshrohilla&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
 <br>
 <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=pariveshrohilla&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+<br>
+<img width=390 src="https://gitcard-studio.creativecode.com.co/api/trophies?username=pariveshrohilla&theme=react&locale=en&border_radius=10"/>
 </div>
 
 <br/><br/>
